@@ -129,6 +129,14 @@ See the topic index below for the problem links and the current set of solutions
 |  |
 | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/arpitaengineer08-source/dsa/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/arpitaengineer08-source/dsa/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/arpitaengineer08-source/dsa/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->thms — LeetCode Practice
 
 A structured collection of solved LeetCode problems, organised by topic and maintained through LeetHub v2. This repository documents ongoing problem-solving practice across core data structures and algorithmic techniques.
