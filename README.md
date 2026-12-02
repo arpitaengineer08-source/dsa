@@ -31,12 +31,14 @@ See the topic index below for the problem links and the current set of solutions
 ## String
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/arpitaengineer08-source/dsa/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/arpitaengineer08-source/dsa/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/arpitaengineer08-source/dsa/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/arpitaengineer08-source/dsa/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Array
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/arpitaengineer08-source/dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/arpitaengineer08-source/dsa/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/arpitaengineer08-source/dsa/tree/master/1357-apply-discount-every-n-orders) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/arpitaengineer08-source/dsa/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -55,6 +57,7 @@ See the topic index below for the problem links and the current set of solutions
 ## Sorting
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/arpitaengineer08-source/dsa/tree/master/1202-smallest-string-with-swaps) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/arpitaengineer08-source/dsa/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/arpitaengineer08-source/dsa/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/arpitaengineer08-source/dsa/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -66,6 +69,7 @@ See the topic index below for the problem links and the current set of solutions
 ## Hash Table
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/arpitaengineer08-source/dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/arpitaengineer08-source/dsa/tree/master/1357-apply-discount-every-n-orders) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/arpitaengineer08-source/dsa/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3934-smallest-unique-subarray](https://github.com/arpitaengineer08-source/dsa/tree/master/3934-smallest-unique-subarray) |
@@ -76,6 +80,7 @@ See the topic index below for the problem links and the current set of solutions
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/arpitaengineer08-source/dsa/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/arpitaengineer08-source/dsa/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Math
 |  |
@@ -138,6 +143,7 @@ See the topic index below for the problem links and the current set of solutions
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/arpitaengineer08-source/dsa/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/arpitaengineer08-source/dsa/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
@@ -163,6 +169,10 @@ See the topic index below for the problem links and the current set of solutions
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/arpitaengineer08-source/dsa/tree/master/1201-ugly-number-iii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/arpitaengineer08-source/dsa/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->thms — LeetCode Practice
 
 A structured collection of solved LeetCode problems, organised by topic and maintained through LeetHub v2. This repository documents ongoing problem-solving practice across core data structures and algorithmic techniques.
