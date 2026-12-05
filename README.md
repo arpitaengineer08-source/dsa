@@ -35,6 +35,7 @@ See the topic index below for the problem links and the current set of solutions
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/arpitaengineer08-source/dsa/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/arpitaengineer08-source/dsa/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/arpitaengineer08-source/dsa/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/arpitaengineer08-source/dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/arpitaengineer08-source/dsa/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
@@ -137,6 +138,7 @@ See the topic index below for the problem links and the current set of solutions
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/arpitaengineer08-source/dsa/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/arpitaengineer08-source/dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -178,6 +180,10 @@ See the topic index below for the problem links and the current set of solutions
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/arpitaengineer08-source/dsa/tree/master/3884-first-matching-character-from-both-ends) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/arpitaengineer08-source/dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->thms — LeetCode Practice
 
 A structured collection of solved LeetCode problems, organised by topic and maintained through LeetHub v2. This repository documents ongoing problem-solving practice across core data structures and algorithmic techniques.
