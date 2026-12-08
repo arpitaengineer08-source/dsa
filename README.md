@@ -44,6 +44,7 @@ See the topic index below for the problem links and the current set of solutions
 | [1202-smallest-string-with-swaps](https://github.com/arpitaengineer08-source/dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/arpitaengineer08-source/dsa/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/arpitaengineer08-source/dsa/tree/master/1357-apply-discount-every-n-orders) |
+| [2256-minimum-average-difference](https://github.com/arpitaengineer08-source/dsa/tree/master/2256-minimum-average-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/arpitaengineer08-source/dsa/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/arpitaengineer08-source/dsa/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/arpitaengineer08-source/dsa/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -107,6 +108,7 @@ See the topic index below for the problem links and the current set of solutions
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/arpitaengineer08-source/dsa/tree/master/1352-product-of-the-last-k-numbers) |
+| [2256-minimum-average-difference](https://github.com/arpitaengineer08-source/dsa/tree/master/2256-minimum-average-difference) |
 ## Sliding Window
 |  |
 | ------- |
