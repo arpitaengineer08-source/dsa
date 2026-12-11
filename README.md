@@ -38,6 +38,7 @@ See the topic index below for the problem links and the current set of solutions
 | [3331-find-subtree-sizes-after-changes](https://github.com/arpitaengineer08-source/dsa/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/arpitaengineer08-source/dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/arpitaengineer08-source/dsa/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/arpitaengineer08-source/dsa/tree/master/3983-subsequence-after-one-replacement) |
 ## Array
 |  |
 | ------- |
@@ -185,6 +186,7 @@ See the topic index below for the problem links and the current set of solutions
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/arpitaengineer08-source/dsa/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/arpitaengineer08-source/dsa/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
