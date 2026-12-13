@@ -32,6 +32,7 @@ See the topic index below for the problem links and the current set of solutions
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/arpitaengineer08-source/dsa/tree/master/1202-smallest-string-with-swaps) |
+| [1844-replace-all-digits-with-characters](https://github.com/arpitaengineer08-source/dsa/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/arpitaengineer08-source/dsa/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/arpitaengineer08-source/dsa/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/arpitaengineer08-source/dsa/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
