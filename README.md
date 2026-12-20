@@ -50,6 +50,7 @@ See the topic index below for the problem links and the current set of solutions
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/arpitaengineer08-source/dsa/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/arpitaengineer08-source/dsa/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/arpitaengineer08-source/dsa/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2104-sum-of-subarray-ranges](https://github.com/arpitaengineer08-source/dsa/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/arpitaengineer08-source/dsa/tree/master/2256-minimum-average-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/arpitaengineer08-source/dsa/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/arpitaengineer08-source/dsa/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -210,6 +211,7 @@ See the topic index below for the problem links and the current set of solutions
 ## Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/arpitaengineer08-source/dsa/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/arpitaengineer08-source/dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Matrix
 |  |
@@ -220,6 +222,10 @@ See the topic index below for the problem links and the current set of solutions
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/arpitaengineer08-source/dsa/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/arpitaengineer08-source/dsa/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->thms — LeetCode Practice
 
 A structured collection of solved LeetCode problems, organised by topic and maintained through LeetHub v2. This repository documents ongoing problem-solving practice across core data structures and algorithmic techniques.
