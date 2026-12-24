@@ -110,6 +110,7 @@ See the topic index below for the problem links and the current set of solutions
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/arpitaengineer08-source/dsa/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/arpitaengineer08-source/dsa/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/arpitaengineer08-source/dsa/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/arpitaengineer08-source/dsa/tree/master/3360-stone-removal-game) |
@@ -228,6 +229,10 @@ See the topic index below for the problem links and the current set of solutions
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/arpitaengineer08-source/dsa/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/arpitaengineer08-source/dsa/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->thms — LeetCode Practice
 
 A structured collection of solved LeetCode problems, organised by topic and maintained through LeetHub v2. This repository documents ongoing problem-solving practice across core data structures and algorithmic techniques.
