@@ -104,6 +104,7 @@ See the topic index below for the problem links and the current set of solutions
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/arpitaengineer08-source/dsa/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/arpitaengineer08-source/dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/arpitaengineer08-source/dsa/tree/master/1992-find-all-groups-of-farmland) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/arpitaengineer08-source/dsa/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -111,6 +112,7 @@ See the topic index below for the problem links and the current set of solutions
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/arpitaengineer08-source/dsa/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/arpitaengineer08-source/dsa/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/arpitaengineer08-source/dsa/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/arpitaengineer08-source/dsa/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/arpitaengineer08-source/dsa/tree/master/3360-stone-removal-game) |
@@ -203,6 +205,7 @@ See the topic index below for the problem links and the current set of solutions
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/arpitaengineer08-source/dsa/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/arpitaengineer08-source/dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/arpitaengineer08-source/dsa/tree/master/1992-find-all-groups-of-farmland) |
 ## Two Pointers
@@ -233,6 +236,10 @@ See the topic index below for the problem links and the current set of solutions
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/arpitaengineer08-source/dsa/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/arpitaengineer08-source/dsa/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->thms — LeetCode Practice
 
 A structured collection of solved LeetCode problems, organised by topic and maintained through LeetHub v2. This repository documents ongoing problem-solving practice across core data structures and algorithmic techniques.
