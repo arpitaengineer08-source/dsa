@@ -249,6 +249,10 @@ See the topic index below for the problem links and the current set of solutions
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/arpitaengineer08-source/dsa/tree/master/0672-bulb-switcher-ii) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/arpitaengineer08-source/dsa/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->thms — LeetCode Practice
 
 A structured collection of solved LeetCode problems, organised by topic and maintained through LeetHub v2. This repository documents ongoing problem-solving practice across core data structures and algorithmic techniques.
