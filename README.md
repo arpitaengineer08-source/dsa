@@ -252,6 +252,7 @@ See the topic index below for the problem links and the current set of solutions
 ## Database
 |  |
 | ------- |
+| [0584-find-customer-referee](https://github.com/arpitaengineer08-source/dsa/tree/master/0584-find-customer-referee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/arpitaengineer08-source/dsa/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->thms — LeetCode Practice
 
