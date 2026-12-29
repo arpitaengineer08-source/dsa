@@ -46,6 +46,7 @@ See the topic index below for the problem links and the current set of solutions
 ## Array
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/arpitaengineer08-source/dsa/tree/master/0088-merge-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/arpitaengineer08-source/dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/arpitaengineer08-source/dsa/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/arpitaengineer08-source/dsa/tree/master/1357-apply-discount-every-n-orders) |
@@ -78,6 +79,7 @@ See the topic index below for the problem links and the current set of solutions
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/arpitaengineer08-source/dsa/tree/master/0088-merge-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/arpitaengineer08-source/dsa/tree/master/1202-smallest-string-with-swaps) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/arpitaengineer08-source/dsa/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/arpitaengineer08-source/dsa/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -220,6 +222,7 @@ See the topic index below for the problem links and the current set of solutions
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/arpitaengineer08-source/dsa/tree/master/0088-merge-sorted-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/arpitaengineer08-source/dsa/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/arpitaengineer08-source/dsa/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/arpitaengineer08-source/dsa/tree/master/3983-subsequence-after-one-replacement) |
