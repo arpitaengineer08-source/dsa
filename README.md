@@ -47,6 +47,7 @@ See the topic index below for the problem links and the current set of solutions
 ## Array
 |  |
 | ------- |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/arpitaengineer08-source/dsa/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/arpitaengineer08-source/dsa/tree/master/0088-merge-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/arpitaengineer08-source/dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/arpitaengineer08-source/dsa/tree/master/1352-product-of-the-last-k-numbers) |
@@ -225,6 +226,7 @@ See the topic index below for the problem links and the current set of solutions
 ## Two Pointers
 |  |
 | ------- |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/arpitaengineer08-source/dsa/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/arpitaengineer08-source/dsa/tree/master/0088-merge-sorted-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/arpitaengineer08-source/dsa/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/arpitaengineer08-source/dsa/tree/master/3884-first-matching-character-from-both-ends) |
