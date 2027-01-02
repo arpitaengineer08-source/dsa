@@ -48,6 +48,7 @@ See the topic index below for the problem links and the current set of solutions
 ## Array
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/arpitaengineer08-source/dsa/tree/master/0045-jump-game-ii) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/arpitaengineer08-source/dsa/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/arpitaengineer08-source/dsa/tree/master/0088-merge-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/arpitaengineer08-source/dsa/tree/master/1202-smallest-string-with-swaps) |
@@ -75,6 +76,7 @@ See the topic index below for the problem links and the current set of solutions
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/arpitaengineer08-source/dsa/tree/master/0045-jump-game-ii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/arpitaengineer08-source/dsa/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/arpitaengineer08-source/dsa/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/arpitaengineer08-source/dsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -93,6 +95,7 @@ See the topic index below for the problem links and the current set of solutions
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/arpitaengineer08-source/dsa/tree/master/0045-jump-game-ii) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/arpitaengineer08-source/dsa/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/arpitaengineer08-source/dsa/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/arpitaengineer08-source/dsa/tree/master/2088-count-fertile-pyramids-in-a-land) |
