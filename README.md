@@ -51,6 +51,7 @@ See the topic index below for the problem links and the current set of solutions
 | [0045-jump-game-ii](https://github.com/arpitaengineer08-source/dsa/tree/master/0045-jump-game-ii) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/arpitaengineer08-source/dsa/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/arpitaengineer08-source/dsa/tree/master/0088-merge-sorted-array) |
+| [0274-h-index](https://github.com/arpitaengineer08-source/dsa/tree/master/0274-h-index) |
 | [1202-smallest-string-with-swaps](https://github.com/arpitaengineer08-source/dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/arpitaengineer08-source/dsa/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/arpitaengineer08-source/dsa/tree/master/1357-apply-discount-every-n-orders) |
@@ -86,6 +87,7 @@ See the topic index below for the problem links and the current set of solutions
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/arpitaengineer08-source/dsa/tree/master/0088-merge-sorted-array) |
+| [0274-h-index](https://github.com/arpitaengineer08-source/dsa/tree/master/0274-h-index) |
 | [1202-smallest-string-with-swaps](https://github.com/arpitaengineer08-source/dsa/tree/master/1202-smallest-string-with-swaps) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/arpitaengineer08-source/dsa/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/arpitaengineer08-source/dsa/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -275,6 +277,10 @@ See the topic index below for the problem links and the current set of solutions
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/arpitaengineer08-source/dsa/tree/master/2053-kth-distinct-string-in-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/arpitaengineer08-source/dsa/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->thms — LeetCode Practice
 
 A structured collection of solved LeetCode problems, organised by topic and maintained through LeetHub v2. This repository documents ongoing problem-solving practice across core data structures and algorithmic techniques.
